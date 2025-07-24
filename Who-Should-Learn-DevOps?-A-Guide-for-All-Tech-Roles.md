@@ -30,7 +30,7 @@ With DevOps expertise, IT managers can help teams more. They can build a culture
 
 ### 6. Freelancers and Entrepreneurs Who Want Efficiency
 
-DevOps helps freelancers and beginning entrepreneurs as well. Normally, they manage development and deployment on their own. DevOps enables them to automate monotonous chores. It streamlines the launch of a product. It helps to guarantee fewer errors during production. With DevOps tools, they can readily create and administer systems. It keeps them in a quick industry competitive.
+DevOps helps freelancers and beginning entrepreneurs as well. Normally, they manage development and deployment on their own. DevOps enables them to automate monotonous chores. It streamlines the launch of a product. It helps to guarantee fewer errors during production. With DevOps [tools](https://github.com/), they can readily create and administer systems. It keeps them in a quick industry competitive.
 
 ## Conclusion
 
